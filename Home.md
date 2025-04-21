@@ -16,11 +16,12 @@
 
 ## **_Contributions_** :
 
-Maxime a réalisé la mise en place des lumières, faire les lightmaps en variant le realtime et le baked, le menu de lancement du jeu
+- Maxime a réalisé la mise en place des lumières, faire les lightmaps en variant le realtime et le baked, le menu de lancement du jeu. 
+Grâce à cela Maxime a pu apprendre commencer les lumières sont générées, les différents types de lumières à utiliser en fonction de ce qu'on souhaites faire. 
 
-Benjamin a réalisé la mécanique de fusions, de duplications et de suppression, a mis en place le décor générale du jeu ainsi que les différentes interactions avec les éléments du décors (Grabable). Réalisation des quêtes sur le tableau. 
+- Benjamin a réalisé la mécanique de fusions, de duplications et de suppression, a mis en place le décor générale du jeu ainsi que les différentes interactions avec les éléments du décors (Grabable). Réalisation des quêtes sur le tableau. Il a pu apprendre à manipuler les différents gameObjects et propriétés dans C# afin de pouvoir modifier leur état. 
 
-Noé est le point de départ des différentes mécaniques du jeu en imaginant les meilleurs moyens pour fusionner et limité les bug liés à la duplication et suppression 
+- Noé est le point de départ des différentes mécaniques du jeu en imaginant les meilleurs moyens pour fusionner et limité les bug liés à la duplication et suppression.
 
 ## **_Autocritiques_ **: 
 
